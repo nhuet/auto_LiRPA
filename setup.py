@@ -41,8 +41,8 @@ setup(
     packages=find_packages(),
     install_requires=[
         f'torch>={pytorch_version_l},<{pytorch_version_u}',
-        f'torchvision>={torchvision_version_l},<{torchvision_version_u}',
-        'numpy>=1.20,<2.0',
+        f'torchvision>={torchvision_version_l}',
+        'numpy>=1.20',
         'packaging>=20.0',
         'pytest==8.1.1',
         'pylint>=2.15',
