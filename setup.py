@@ -40,7 +40,7 @@ setup(
     author_email='huan@huan-zhang.com, zhouxingshichn@gmail.com, xiangruzh0915@gmail.com, jorgejc2@illinois.edu, duozhou2@illinois.edu, brix@cs.rwth-aachen.de, keyis2@illinois.edu, hx84@duke.edu, kx46@drexel.edu, haoc8@illinois.edu, keyulu2@illinois.edu',
     packages=find_packages(),
     install_requires=[
-        f'torch>={pytorch_version_l},<{pytorch_version_u}',
+        f'torch>={pytorch_version_l}',
         f'torchvision>={torchvision_version_l}',
         'numpy>=1.20',
         'packaging>=20.0',
