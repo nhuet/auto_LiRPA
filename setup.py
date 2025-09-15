@@ -25,8 +25,9 @@ with open('auto_LiRPA/__init__.py') as file:
         if '__version__' in line:
             version = eval(line.strip().split()[-1])
 
-this_directory = Path(__file__).parent
-long_description = (this_directory / 'README.md').read_text()
+# this_directory = Path(__file__).parent
+# long_description = (this_directory / 'README.md').read_text(encoding="utf8")
+long_description = 'A library for Automatic Linear Relaxation based Perturbation Analysis (LiRPA) on general computational graphs, with a focus on adversarial robustness verification and certification of deep neural networks.'
 
 print(f'Installing auto_LiRPA {version}')
 setup(
